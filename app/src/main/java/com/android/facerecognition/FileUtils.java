@@ -57,8 +57,8 @@ public class FileUtils {
         }
         return classifier;
     }
-    public static String loadTrained(Context context) {
-        File file = new File(  context.getExternalFilesDir(Environment.DIRECTORY_PICTURES), "TrainedData/lbph_trained_data.xml");
+    public static String loadTrained() {
+        File file = new File(Environment.getExternalStorageDirectory(), "TrainedData/lbph_trained_data.xml");
 
         return file.toString();
     }

@@ -22,5 +22,10 @@ public class MainActivity extends AppCompatActivity {
             Intent swap = new Intent(MainActivity.this, TrainActivity.class);
             startActivity(swap);
         });
+
+        binding.btnRecognize.setOnClickListener(v ->{
+            Intent recog = new Intent(MainActivity.this,RecognizeActivity.class);
+            startActivity(recog);
+        });
     }
 }
